@@ -1,0 +1,5 @@
+{
+  "name": "La Despensa de la Mascota",
+  "description": "Una tienda en línea completa para mascotas con catálogo, carrito de compras, checkout y autenticación de usuarios.",
+  "requestFramePermissions": []
+}
